@@ -314,6 +314,7 @@ Selected Space & Physics projects:
 * [Cosmographia](https://naif.jpl.nasa.gov/naif/cosmographia.html) - A SPICE-enhanced version of the open source visualization tool.
 * [Astrometrica](http://iasc.cosmosearch.org/Home/Astrometrica) - Software which provides the ability to easily compare astromerical images for the purpose of moving object detection.
 * [TOM Toolkit](https://lco.global/tomtoolkit/) - The TOM Toolkit is an open-source software package which enables users to easily build a TOM system and customize it for their science.
+* [Planet Size Comparison](https://playsizecomparison.com/planet-size-comparison-game) - Interactive 3D browser scale comparison game for planets, moons, and spacecraft based on real physical measurements.
 
 ## Repositories
 
