@@ -314,6 +314,7 @@ Selected Space & Physics projects:
 * [Cosmographia](https://naif.jpl.nasa.gov/naif/cosmographia.html) - A SPICE-enhanced version of the open source visualization tool.
 * [Astrometrica](http://iasc.cosmosearch.org/Home/Astrometrica) - Software which provides the ability to easily compare astromerical images for the purpose of moving object detection.
 * [TOM Toolkit](https://lco.global/tomtoolkit/) - The TOM Toolkit is an open-source software package which enables users to easily build a TOM system and customize it for their science.
+* [Tyche-1](https://huggingface.co/tyche-space/tyche-1) - Open-weight 26B-parameter Apache-2.0 model for executable observational astronomy across optical, infrared, sub-mm, radio, and X-ray archival data.
 
 ## Repositories
 
