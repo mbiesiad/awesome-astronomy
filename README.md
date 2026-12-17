@@ -178,6 +178,7 @@ The field of science that using maths, physics, chemistry, IT and more to descri
 * [Astrophotography/ Amateur Astronomy Enthusiasts](https://www.facebook.com/groups/astrophotographers/) - Facebook' group about astrophotography.
 * [Astrophotography tips](https://skyandtelescope.org/astronomy-resources/astrophotography-tips/) - Astrophotography: Tips & Techniques (skyandtelescope.org).
 * [Astrophotography how-to](https://www.astropix.com/) - Catching the Light. Astrophotography by Jerry Lodriguss.
+* [Star Trail Stacker guides](https://startrailstacker.com/guides/) - Guides and step-by-step tutorials on star trails, nightscapes and deep-sky stacking.
 * [TWAN](https://twanight.org/galleries/) - The World At Night is an international effort to present stunning nightscape photos and timelapse videos of the world’s landmarks against celestial attractions. TWAN is a bridge between art, science, and culture.
 
 ## Society
