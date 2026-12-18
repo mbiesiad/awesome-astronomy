@@ -106,6 +106,7 @@ The field of science that using maths, physics, chemistry, IT and more to descri
 * [Pan-STARRS](http://pswww.ifa.hawaii.edu/pswww) - The Panoramic Survey Telescope and Rapid Response System.
 * [NASA PDS: Small Bodies Node](https://pds-smallbodies.astro.umd.edu/) - The Small Bodies Node (SBN) is a part of NASA's Planetary Data System, specializes in the archiving, cataloging, and distributing of scientific data sets relevant to asteroids, comets and interplanetary dust.
 * [IAWN](http://iawn.net/) - International Asteroid Warning Network.
+* [Second-Shadow](https://github.com/nazeeh111/Second-Shadow) - Offline Python occultation planning packet, geometric obstruction proof checker, and printable observer map for testing asteroid satellite exclusion bounds (MIT).
 * [MLS](https://newton.spacedys.com/neodys/index.php?pc=2.1.0&o=G96) - Mount Lemmon Survey is a part of the Catalina Sky Survey with observatory code G96.
 * [Spacewatch](https://spacewatch.lpl.arizona.edu/) - An astronomical survey that specializes in the study of minor planets, including various types of asteroids and comets at Kitt Peak National Observatory near Tucson, Arizona, in the United States.
 * [CSS](https://catalina.lpl.arizona.edu/) - An astronomical survey to discover comets and asteroids. It is conducted at the Steward Observatory's Catalina Station, located near Tucson, Arizona, in the United States.
