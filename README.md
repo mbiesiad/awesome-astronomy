@@ -137,6 +137,7 @@ The field of science that using maths, physics, chemistry, IT and more to descri
 * [SOHO Newsroom](https://soho.nascom.nasa.gov/newsroom/) - Newsroom for Solar and Heliospheric Observatory.
 * [Sunspots](https://soho.nascom.nasa.gov/sunspots/) - Sunspots by SOHO.
 * [JHelioviewer](https://www.jhelioviewer.org/) - A visualization software for solar image data based on the JPEG 2000 compression standard.
+* [AuroraOval](https://auroraoval.com) - Real-time Northern and Southern Lights visibility tracker combining 1-minute NOAA SOLAR1/DSCOVR L1 solar wind (Bz, Bt, speed, ETA), OVATION oval reach, darkness, and hourly cloud cover across 529 hubs (also offers a free read-only API/MCP and CC BY 4.0 Solar Cycle 25 dataset).
 
 ## The Moon
 
