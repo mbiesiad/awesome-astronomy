@@ -344,6 +344,7 @@ Selected Space & Physics projects:
 * [WebbCompare](https://github.com/JohnEdChristensen/WebbCompare) - Comparison James Webb Space Telescope images with older images.
 * [ASCOM Initiative](https://github.com/ASCOMInitiative) - ASCOM repo.
 * [OpenAstronomy](https://github.com/openastronomy) - OpenAstronomy repo.
+* [de440s-eclipse-2027](https://github.com/nderkowski/de440s-eclipse-2027) - Local contact times, totality, Sun altitude, path-edge distance and August cloud cover for 392 towns for the 2 August 2027 total solar eclipse, computed from JPL DE440s, with a Python lookup tool and a Skyfield cross-check (data CC BY 4.0, code MIT).
 
 ## Apps
 
