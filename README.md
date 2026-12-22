@@ -351,6 +351,7 @@ Selected Space & Physics projects:
 * [Google Sky](https://www.google.com/sky/) - The space version of Google's Earth application.
 * [Sky Map](https://play.google.com/store/apps/details?id=com.google.android.stardroid&hl=en&gl=US) - A hand-held planetarium for your the Android device.
 * [Heavens-Above](https://play.google.com/store/apps/details?id=com.heavens_above.viewer&hl=en&gl=US) - App provides you with precise pass predictions for the ISS, visible satellites and radio satellites.
+* [Still Arriving](https://michnnd.github.io/still-arriving/) - A free web page that finds the star whose light left at about the time you were born, and flies you to it through 109,400 catalogue stars.
 * [Star Trails](https://play.google.com/store/apps/details?id=com.slash.startrails&hl=en&gl=US) - App quite good, If you have some long exposures and want to create star trails from them.
 * [Night Sky](https://apps.apple.com/us/app/night-sky/id475772902) - A stargazing reference app, where the user can explore a virtual representation of the night sky to identify stars, planets, constellations and satellites.
 
