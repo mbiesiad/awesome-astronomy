@@ -336,6 +336,7 @@ Selected Space & Physics projects:
 * [astronomia](https://github.com/commenthol/astronomia) - An astronomical library.
 * [PyTransit](https://github.com/hpparvi/PyTransit) - Fast and easy exoplanet transit light curve modelling.
 * [gaia_tools](https://github.com/jobovy/gaia_tools) - Tools for working with the ESA Gaia data and related data sets.
+* [gaia-harpoon](https://github.com/y22t19053/gaia-harpoon) - Serverless 4MB-Range Apache Parquet streamer, sub-arcsecond `GaiaSourceEnvironment` neighbor de-blender, and multi-core `2+2` doubly eclipsing quadruple / variable-star discovery engine for ESA Gaia DR4 (`AGPL-3.0-only`).
 * [Astropy](https://github.com/astropy/astropy) - Repository for the Astropy core package.
 * [INDIGO](https://github.com/indigo-astronomy/indigo) - A system of standards and frameworks for multiplatform and distributed astronomy software development designed to scale with your needs.
 * [Supernova Hunters results](https://supernovahunters.github.io/) - Repo about results of Supernova Hunters project.
