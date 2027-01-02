@@ -145,6 +145,7 @@ The field of science that using maths, physics, chemistry, IT and more to descri
 
 > _A full moon captured July 18, 2008. Credit: NASA/Sean Smith https://asd.gsfc.nasa.gov/blueshift/index.php/2015/02/12/no-mardi-gras-under-a-full-moon/_
 
+* [2027 Moon Phase Calendar](https://heykarma.app/en/articles/moon-calendar-2027) - Dates and local times for the four main lunar phases, with an iCalendar download.
 * [Moon Society](https://www.moonsociety.org/) - Space advocacy organization.
 
 ## Experiments
